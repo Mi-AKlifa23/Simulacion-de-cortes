@@ -1,0 +1,327 @@
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simulador de Corte — Navaja &amp; Trazo</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="b86bf0c54e5a06d6===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#D97706',
+        'on-accent': '#2A2A2A',
+        'accent-container': '#FEF3C7',
+        'on-accent-container': '#78350F',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'light-primary': '#00236F',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1E3A8A',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#555D7E',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#D0D8FF',
+        'light-on-secondary-container': '#111A37',
+        'light-tertiary': '#4B1C00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#6E2C00',
+        'light-on-tertiary-container': '#FFDBCB',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF8FF',
+        'light-on-background': '#1A1B21',
+        'light-surface': '#FAF8FF',
+        'light-surface-dim': '#DAD9E1',
+        'light-surface-bright': '#FAF8FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F4F3FA',
+        'light-surface-container': '#EEEDF4',
+        'light-surface-container-high': '#E9E7EF',
+        'light-surface-container-highest': '#E3E1E9',
+        'light-on-surface': '#1A1B21',
+        'light-surface-variant': '#E1E1EF',
+        'light-on-surface-variant': '#444651',
+        'light-outline': '#757682',
+        'light-outline-variant': '#C5C5D3',
+        'light-inverse-surface': '#2F3036',
+        'light-inverse-on-surface': '#F1F0F7',
+        'light-inverse-primary': '#B6C4FF',
+        'dark-primary': '#B6C4FF',
+        'dark-on-primary': '#05297A',
+        'dark-primary-container': '#1E3A8A',
+        'dark-on-primary-container': '#DCE1FF',
+        'dark-secondary': '#BDC5EB',
+        'dark-on-secondary': '#262F4D',
+        'dark-secondary-container': '#3D4565',
+        'dark-on-secondary-container': '#DCE1FF',
+        'dark-tertiary': '#FFB691',
+        'dark-on-tertiary': '#552000',
+        'dark-tertiary-container': '#6E2C00',
+        'dark-on-tertiary-container': '#FFDBCB',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121318',
+        'dark-on-background': '#E3E1E9',
+        'dark-surface': '#121318',
+        'dark-surface-dim': '#121318',
+        'dark-surface-bright': '#38393F',
+        'dark-surface-container-lowest': '#0D0E13',
+        'dark-surface-container-low': '#1A1B21',
+        'dark-surface-container': '#1E1F25',
+        'dark-surface-container-high': '#292A2F',
+        'dark-surface-container-highest': '#34343A',
+        'dark-on-surface': '#E3E1E9',
+        'dark-surface-variant': '#444651',
+        'dark-on-surface-variant': '#C5C5D3',
+        'dark-outline': '#8F909D',
+        'dark-outline-variant': '#444651',
+        'dark-inverse-surface': '#E3E1E9',
+        'dark-inverse-on-surface': '#2F3036',
+        'dark-inverse-primary': '#4059AA',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Bricolage Grotesque"', 'sans-serif'],
+        'headline': ['"Bricolage Grotesque"', 'sans-serif'],
+        'title': ['"DM Sans"', 'sans-serif'],
+        'body': ['"DM Sans"', 'sans-serif'],
+        'label': ['"DM Sans"', 'sans-serif'],
+        'mono': ['"IBM Plex Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-lg': ['20px', { lineHeight: '24px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&amp;family=DM+Sans:wght@400;500;600&amp;family=IBM+Plex+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body">
+  <div class="min-h-screen max-w-md mx-auto bg-light-surface flex flex-col justify-between">
+
+    <!-- Contextual Task Header -->
+    <header class="px-page-margin pt-5 pb-3 flex items-center justify-between gap-3">
+      <!-- COMPONENT: button-icon -->
+      <a href="../diagnostico-cortes/DiagnosticoCortes.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Volver a resultados" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container-low">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_back</span>
+      </a>
+      <div class="text-center">
+        <p data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Mateo Ríos · Simulador</p>
+        <h1 id="cut-title" data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Textured Crop con Fade</h1>
+      </div>
+      <!-- COMPONENT: badge-numeric -->
+      <span id="cut-match-badge" data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center px-2.5 py-1 rounded-full bg-accent-container text-on-accent-container">
+        <span id="cut-match-text" data-design-text-token="mono-sm" class="font-mono text-mono-sm tabular-nums">96%</span>
+      </span>
+    </header>
+
+    <main class="px-page-margin flex-1 flex flex-col gap-4 pb-6">
+      <!-- Angle & Before/After Tabs -->
+      <!-- COMPONENT: tabs-horizontal -->
+      <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal" class="w-full flex flex-col gap-3">
+        <div role="tablist" aria-label="Ángulos de simulación" class="grid grid-cols-3 gap-1 p-1 rounded-full bg-light-surface-container">
+          <button role="tab" id="tab-frontal" aria-selected="true" aria-controls="panel-frontal" tabindex="0" class="px-3 py-2 rounded-full bg-light-surface-container-lowest text-light-on-surface shadow-sm transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-md" class="font-label text-label-md">Simulación</span>
+          </button>
+          <button role="tab" id="tab-lateral" aria-selected="false" aria-controls="panel-lateral" tabindex="-1" class="px-3 py-2 rounded-full text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-md" class="font-label text-label-md">Perfil</span>
+          </button>
+          <button role="tab" id="tab-comparar" aria-selected="false" aria-controls="panel-comparar" tabindex="-1" class="px-3 py-2 rounded-full text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-md" class="font-label text-label-md">Antes / Después</span>
+          </button>
+        </div>
+
+        <!-- Panel 1: Main Cut Preview -->
+        <div role="tabpanel" id="panel-frontal" aria-labelledby="tab-frontal" tabindex="0">
+          <div class="relative rounded-xl overflow-hidden border border-light-outline-variant bg-light-surface-container-highest aspect-[3/4]">
+            <img id="preview-image" src="https://lh3.googleusercontent.com/aida/ALJJyrBojmZBSTH5kooT9UpmiCKmdXcvMib17EKnY0NBQm5mCFpIrW38t3ABRW8eCWrZ8JSwfII-WdubnY1vjfHt5ZtogTEVjyTsLJbUj6vD1QNZMk4Xg1zMrU8MB-R472YFXXh_5cE2kDb_xeVpd9vOkmTuTLV2j97HifJSkFwQrUnyhez6nLF3ZwfrRaak39AS3VADtaan2lSiIKW5eYxmPmvAwZRvFpkO6s1IWGdOXawCaxZ9On2hyLvkjQDLMg" alt="Vista previa del corte seleccionado en Mateo Ríos" class="w-full h-full object-cover" data-stitch-original-src="f65a734ba2dd6cf0===../../images/corte_textured_crop.jpg">
+            <div class="absolute bottom-3 inset-x-3 bg-light-surface-container-lowest rounded-lg p-3 border border-light-outline-variant shadow-sm flex items-center justify-between gap-3">
+              <div>
+                <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Guía técnica para barbero</p>
+                <p id="cut-recipe" data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface">Laterales #1.5 a #0.5 · Top 5 cm tijera</p>
+              </div>
+              <span class="material-symbols-outlined text-light-primary shrink-0" aria-hidden="true">content_cut</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Panel 2: Side Profile Reference -->
+        <div role="tabpanel" id="panel-lateral" aria-labelledby="tab-lateral" tabindex="0" hidden>
+          <div class="relative rounded-xl overflow-hidden border border-light-outline-variant bg-light-surface-container-highest aspect-[3/4]">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAnSC-OSsCDSwcUcbcA5GfThYY4Bp-6443Ub_tipRoBpb7UO4L4NnaczdXgQ0A6ufzYqY1wf1KRJvVYcLHWHSj6CHddARb7TZtq5dshebk-eBK-SK2X5mS_BOf37DfQk2DRcI_9GTFdv470e-UxzdDasDsi4oSwzCaBNKAzdsz-fdXZhXFM8hQlm9HXOVDhn8KboJTRCOCT1Q6K3FKWfHpOXf8P0weAhTjXS0nPvBuD5_y8OoMd" alt="Perfil lateral con guía de degradado" class="w-full h-full object-cover" data-stitch-original-src="aaaf72b0b03f3a7e===../../images/mateo_lateral.jpg">
+            <div class="absolute bottom-3 inset-x-3 bg-light-surface-container-lowest rounded-lg p-3 border border-light-outline-variant shadow-sm">
+              <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Línea de degradado recomendada</p>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Fade medio siguiendo la curva occipital sin subir de la sien.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Panel 3: Before / After Comparison -->
+        <div role="tabpanel" id="panel-comparar" aria-labelledby="tab-comparar" tabindex="0" hidden>
+          <div class="grid grid-cols-2 gap-2">
+            <div class="relative rounded-xl overflow-hidden border border-light-outline-variant aspect-[3/4]">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCH2DhgmGW2UhZNbpatYUuxN1IME6QR2s97Mo_dPOynZ-P2pNHQp_DoiqIhCDCz66uVV85AIDWmXaV4FB5siJLLK1c1RS9mlHk5Wj3CmDbt3aij3LLREmSfImsxXwx1GGH23n9SesyxKf8Vj97nXS0oA-tnS-vMqiD6IfFJPWxan8vCasbp9FKD3pm7Ybg8TzWsNO78sAy2btj1NTfyeTng5iK7G2Dreyz4K7FbFIu710XlqjmEFg" alt="Estado actual antes del corte" class="w-full h-full object-cover" data-stitch-original-src="185386d04827b9df===../../images/mateo_frontal.jpg">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm absolute top-2.5 left-2.5 px-2.5 py-1 rounded-full bg-light-inverse-surface text-light-inverse-on-surface">Antes</span>
+            </div>
+            <div class="relative rounded-xl overflow-hidden border border-light-outline-variant aspect-[3/4]">
+              <img id="compare-after-image" src="https://lh3.googleusercontent.com/aida/ALJJyrBojmZBSTH5kooT9UpmiCKmdXcvMib17EKnY0NBQm5mCFpIrW38t3ABRW8eCWrZ8JSwfII-WdubnY1vjfHt5ZtogTEVjyTsLJbUj6vD1QNZMk4Xg1zMrU8MB-R472YFXXh_5cE2kDb_xeVpd9vOkmTuTLV2j97HifJSkFwQrUnyhez6nLF3ZwfrRaak39AS3VADtaan2lSiIKW5eYxmPmvAwZRvFpkO6s1IWGdOXawCaxZ9On2hyLvkjQDLMg" alt="Simulación después del corte" class="w-full h-full object-cover" data-stitch-original-src="f65a734ba2dd6cf0===../../images/corte_textured_crop.jpg">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm absolute top-2.5 left-2.5 px-2.5 py-1 rounded-full bg-light-primary text-light-on-primary">Después</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Haircut Switcher Carousel -->
+      <section class="flex flex-col gap-2.5">
+        <div class="flex items-center justify-between">
+          <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Probar otro corte recomendado</h2>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Toca para cambiar</span>
+        </div>
+
+        <div class="grid grid-cols-4 gap-2" id="cut-selector">
+          <button type="button" data-cut="crop" data-title="Textured Crop con Fade" data-match="96%" data-recipe="Laterales #1.5 a #0.5 · Top 5 cm tijera" data-img="../../images/corte_textured_crop.jpg" class="flex flex-col items-center gap-1.5 p-1.5 rounded-lg border-2 border-light-primary bg-light-surface-container-lowest text-left">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBojmZBSTH5kooT9UpmiCKmdXcvMib17EKnY0NBQm5mCFpIrW38t3ABRW8eCWrZ8JSwfII-WdubnY1vjfHt5ZtogTEVjyTsLJbUj6vD1QNZMk4Xg1zMrU8MB-R472YFXXh_5cE2kDb_xeVpd9vOkmTuTLV2j97HifJSkFwQrUnyhez6nLF3ZwfrRaak39AS3VADtaan2lSiIKW5eYxmPmvAwZRvFpkO6s1IWGdOXawCaxZ9On2hyLvkjQDLMg" alt="Textured Crop" class="w-full aspect-square rounded-sm object-cover" data-stitch-original-src="f65a734ba2dd6cf0===../../images/corte_textured_crop.jpg">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">Crop 96%</span>
+          </button>
+
+          <button type="button" data-cut="quiff" data-title="Quiff Clásico con Taper" data-match="92%" data-recipe="Taper bajo #1 · Frontal 6 cm con secador" data-img="../../images/corte_quiff_taper.jpg" class="flex flex-col items-center gap-1.5 p-1.5 rounded-lg border border-light-outline-variant bg-light-surface-container-lowest text-left">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAfgIlUjfzbBWV2SS-J6Fv6CzOqyjFaVdr4VEOS0P_P00GgyAphXdxtQn01PKkPq56XHdsv4l6bF6dAetx1OZj-owkqWePuCQniNY6w7aJPAj_lodPmA0a0sUgv_iZO3a-YNAYMuw17pvGJH90qT4kAjfO9kP5dJBYniBWDeGWpWoxndLDgEBsQuIBNKJmhdI3ocq9wG66bjDA-OjARRR0NCxxTrj7Vb7Q9hchICC8Q0WMKbO9byj_Qbx8" alt="Quiff Clásico" class="w-full aspect-square rounded-sm object-cover" data-stitch-original-src="50e6737a6c2cfec3===../../images/corte_quiff_taper.jpg">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Quiff 92%</span>
+          </button>
+
+          <button type="button" data-cut="french" data-title="French Crop" data-match="88%" data-recipe="Low fade #0.5 · Flequillo recto 3 cm" data-img="../../images/corte_french_crop.jpg" class="flex flex-col items-center gap-1.5 p-1.5 rounded-lg border border-light-outline-variant bg-light-surface-container-lowest text-left">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBM6WcQSNGnUl57SCPO-6TMel267smtlgvITNkVOYnqk3W5xdriJK8YrU2MmgNTVMhmX4y_Avqdo03S4KKDGISeAmXccee_2CCWap3xdaElldr-0C04Zgz9PvzE8TCfCSrx0pE_wIxRePq-dYRSnALGd67KIvNAn4myCM-MZ5q4A_n-EYfDPQsJMPrBSTEN4o0-nJVMhqodRTlqahiLTbpqwrDb8KHJUuTk43ZWeZATMQijZVEohGjXCZG5" alt="French Crop" class="w-full aspect-square rounded-sm object-cover" data-stitch-original-src="b6dd38b0165cdf9d===../../images/corte_french_crop.jpg">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">French 88%</span>
+          </button>
+
+          <button type="button" data-cut="sidepart" data-title="Side Part Moderno" data-match="83%" data-recipe="Taper #2 · Raya lateral derecha natural" data-img="../../images/corte_side_part.jpg" class="flex flex-col items-center gap-1.5 p-1.5 rounded-lg border border-light-outline-variant bg-light-surface-container-lowest text-left">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrA3jAdbqX7AWwvTWyrRJFeK913T8-E8mYXMppXuhVTi4fAhqORWTBH1yvI6m617JCv5507Lexz1gcIUZjPjPbpFya_HOayW_b-RUGsEnLttwLTmtlp2gAuIHYrcRSnWUttcLjh-ZobeafRWbwqeJ0aUHteX-vGZvEV4JUqzKBdRBjAqcfa5xDnEFdq_x4NbrhzHQEoPNk8B41LvoRiFDQqoH5RegGXnTtaIV05F7RCQd3Q5mO6oAxBR" alt="Side Part" class="w-full aspect-square rounded-sm object-cover" data-stitch-original-src="ebc0fbc4f3f97f57===../../images/corte_side_part.jpg">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Side 83%</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Save to Client Profile CTA -->
+      <div class="pt-1">
+        <!-- COMPONENT: button-with-icon -->
+        <a href="../inicio-barbero/InicioBarbero.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="w-full inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">bookmark_added</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Guardar corte en ficha de Mateo</span>
+        </a>
+      </div>
+    </main>
+
+  </div>
+
+  <script>
+    // Tab switching
+    const tabs = document.querySelectorAll('[role="tab"]');
+    const panels = document.querySelectorAll('[role="tabpanel"]');
+    tabs.forEach((tab) => {
+      tab.addEventListener('click', () => {
+        tabs.forEach((t) => {
+          t.setAttribute('aria-selected', 'false');
+          t.setAttribute('tabindex', '-1');
+          t.className = 'px-3 py-2 rounded-full text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change ease-state-change';
+        });
+        panels.forEach((p) => p.setAttribute('hidden', ''));
+        tab.setAttribute('aria-selected', 'true');
+        tab.setAttribute('tabindex', '0');
+        tab.className = 'px-3 py-2 rounded-full bg-light-surface-container-lowest text-light-on-surface shadow-sm transition-colors duration-state-change ease-state-change';
+        const target = document.getElementById(tab.getAttribute('aria-controls'));
+        if (target) target.removeAttribute('hidden');
+      });
+    });
+
+    // Cut selector switching
+    const cutButtons = document.querySelectorAll('#cut-selector button');
+    const previewImg = document.getElementById('preview-image');
+    const compareAfterImg = document.getElementById('compare-after-image');
+    const cutTitle = document.getElementById('cut-title');
+    const cutMatch = document.getElementById('cut-match-text');
+    const cutRecipe = document.getElementById('cut-recipe');
+
+    function selectCut(btn) {
+      cutButtons.forEach((b) => {
+        b.className = 'flex flex-col items-center gap-1.5 p-1.5 rounded-lg border border-light-outline-variant bg-light-surface-container-lowest text-left';
+      });
+      btn.className = 'flex flex-col items-center gap-1.5 p-1.5 rounded-lg border-2 border-light-primary bg-light-surface-container-lowest text-left';
+      previewImg.src = btn.dataset.img;
+      compareAfterImg.src = btn.dataset.img;
+      cutTitle.textContent = btn.dataset.title;
+      cutMatch.textContent = btn.dataset.match;
+      cutRecipe.textContent = btn.dataset.recipe;
+    }
+
+    cutButtons.forEach((btn) => {
+      btn.addEventListener('click', () => selectCut(btn));
+    });
+
+    // Support URL param ?cut=
+    const params = new URLSearchParams(window.location.search);
+    const initialCut = params.get('cut');
+    if (initialCut) {
+      const matched = document.querySelector(`#cut-selector button[data-cut="${initialCut}"]`);
+      if (matched) selectCut(matched);
+    }
+  </script>
+
+
+</body></html>

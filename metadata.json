@@ -1,0 +1,6 @@
+{
+  "name": "Navaja & Trazo",
+  "description": "Aplicación de visagismo y simulación de cortes de cabello para barberías.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

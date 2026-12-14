@@ -1,0 +1,303 @@
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inicio y Clientes — Navaja &amp; Trazo</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="b86bf0c54e5a06d6===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#D97706',
+        'on-accent': '#2A2A2A',
+        'accent-container': '#FEF3C7',
+        'on-accent-container': '#78350F',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'light-primary': '#00236F',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1E3A8A',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#555D7E',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#D0D8FF',
+        'light-on-secondary-container': '#111A37',
+        'light-tertiary': '#4B1C00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#6E2C00',
+        'light-on-tertiary-container': '#FFDBCB',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF8FF',
+        'light-on-background': '#1A1B21',
+        'light-surface': '#FAF8FF',
+        'light-surface-dim': '#DAD9E1',
+        'light-surface-bright': '#FAF8FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F4F3FA',
+        'light-surface-container': '#EEEDF4',
+        'light-surface-container-high': '#E9E7EF',
+        'light-surface-container-highest': '#E3E1E9',
+        'light-on-surface': '#1A1B21',
+        'light-surface-variant': '#E1E1EF',
+        'light-on-surface-variant': '#444651',
+        'light-outline': '#757682',
+        'light-outline-variant': '#C5C5D3',
+        'light-inverse-surface': '#2F3036',
+        'light-inverse-on-surface': '#F1F0F7',
+        'light-inverse-primary': '#B6C4FF',
+        'dark-primary': '#B6C4FF',
+        'dark-on-primary': '#05297A',
+        'dark-primary-container': '#1E3A8A',
+        'dark-on-primary-container': '#DCE1FF',
+        'dark-secondary': '#BDC5EB',
+        'dark-on-secondary': '#262F4D',
+        'dark-secondary-container': '#3D4565',
+        'dark-on-secondary-container': '#DCE1FF',
+        'dark-tertiary': '#FFB691',
+        'dark-on-tertiary': '#552000',
+        'dark-tertiary-container': '#6E2C00',
+        'dark-on-tertiary-container': '#FFDBCB',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121318',
+        'dark-on-background': '#E3E1E9',
+        'dark-surface': '#121318',
+        'dark-surface-dim': '#121318',
+        'dark-surface-bright': '#38393F',
+        'dark-surface-container-lowest': '#0D0E13',
+        'dark-surface-container-low': '#1A1B21',
+        'dark-surface-container': '#1E1F25',
+        'dark-surface-container-high': '#292A2F',
+        'dark-surface-container-highest': '#34343A',
+        'dark-on-surface': '#E3E1E9',
+        'dark-surface-variant': '#444651',
+        'dark-on-surface-variant': '#C5C5D3',
+        'dark-outline': '#8F909D',
+        'dark-outline-variant': '#444651',
+        'dark-inverse-surface': '#E3E1E9',
+        'dark-inverse-on-surface': '#2F3036',
+        'dark-inverse-primary': '#4059AA',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Bricolage Grotesque"', 'sans-serif'],
+        'headline': ['"Bricolage Grotesque"', 'sans-serif'],
+        'title': ['"DM Sans"', 'sans-serif'],
+        'body': ['"DM Sans"', 'sans-serif'],
+        'label': ['"DM Sans"', 'sans-serif'],
+        'mono': ['"IBM Plex Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-lg': ['20px', { lineHeight: '24px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&amp;family=DM+Sans:wght@400;500;600&amp;family=IBM+Plex+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body">
+  <div class="min-h-screen max-w-md mx-auto bg-light-surface flex flex-col justify-between pb-24">
+
+    <div>
+      <!-- Top App Shell Header -->
+      <header class="px-page-margin pt-6 pb-4 flex items-center justify-between gap-3">
+        <div class="flex items-center gap-2.5">
+          <div class="w-10 h-10 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">content_cut</span>
+          </div>
+          <div>
+            <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Navaja &amp; Trazo</h1>
+            <p data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Carlos Méndez · Sillón 2</p>
+          </div>
+        </div>
+        <!-- COMPONENT: button-icon -->
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Ajustes de barbería" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">tune</span>
+        </button>
+      </header>
+
+      <main class="px-page-margin flex flex-col gap-6">
+        <!-- Hero New Analysis Card -->
+        <section class="bg-light-primary text-light-on-primary rounded-xl p-5 shadow-sm flex flex-col gap-4">
+          <header class="flex items-start justify-between gap-3">
+            <div class="flex flex-col gap-1">
+              <h2 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-light-on-primary text-balance">Nuevo análisis de visagismo</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-primary-container text-pretty">
+                Escanea rostro, cráneo y cabello en 3 pasos para simular los mejores cortes.
+              </p>
+            </div>
+          </header>
+
+          <div class="grid grid-cols-3 gap-2">
+            <div class="bg-light-primary-container rounded-md p-2.5 flex flex-col items-center gap-1 text-center">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">face</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">1. Rostro</span>
+            </div>
+            <div class="bg-light-primary-container rounded-md p-2.5 flex flex-col items-center gap-1 text-center">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">account_circle</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">2. Cabeza</span>
+            </div>
+            <div class="bg-light-primary-container rounded-md p-2.5 flex flex-col items-center gap-1 text-center">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">texture</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">3. Cabello</span>
+            </div>
+          </div>
+
+          <footer class="flex items-center justify-between gap-3 pt-1">
+            <!-- COMPONENT: button-hero-inverted -->
+            <a href="../escaneo-frontal/EscaneoFrontal.html" data-component-id="button-hero-inverted" data-component-type="button" data-component-variant="inverted" class="w-full inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-light-surface-container-lowest text-light-primary hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">center_focus_strong</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Iniciar escaneo</span>
+            </a>
+          </footer>
+        </section>
+
+        <!-- Recent Client Sessions -->
+        <section class="flex flex-col gap-3">
+          <div class="flex items-center justify-between gap-2">
+            <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Consultas de hoy</h2>
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface-variant tabular-nums">3 clientes</span>
+          </div>
+
+          <div class="flex flex-col gap-3">
+            <!-- Client 1: Mateo Ríos -->
+            <!-- COMPONENT: card-interactive -->
+            <a href="../diagnostico-cortes/DiagnosticoCortes.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-light-surface-container-lowest rounded-xl border border-light-outline-variant p-4 hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change flex items-center justify-between gap-3">
+              <div class="flex items-center gap-3 min-w-0">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCH2DhgmGW2UhZNbpatYUuxN1IME6QR2s97Mo_dPOynZ-P2pNHQp_DoiqIhCDCz66uVV85AIDWmXaV4FB5siJLLK1c1RS9mlHk5Wj3CmDbt3aij3LLREmSfImsxXwx1GGH23n9SesyxKf8Vj97nXS0oA-tnS-vMqiD6IfFJPWxan8vCasbp9FKD3pm7Ybg8TzWsNO78sAy2btj1NTfyeTng5iK7G2Dreyz4K7FbFIu710XlqjmEFg" alt="Mateo Ríos" class="w-12 h-12 rounded-md object-cover shrink-0" data-stitch-original-src="185386d04827b9df===../../images/mateo_frontal.jpg">
+                <div class="min-w-0">
+                  <div class="flex items-center gap-2">
+                    <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Mateo Ríos</h3>
+                    <!-- COMPONENT: badge-numeric -->
+                    <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center px-2 py-0.5 rounded-full bg-accent-container text-on-accent-container">
+                      <span data-design-text-token="mono-sm" class="font-mono text-mono-sm tabular-nums">96% match</span>
+                    </span>
+                  </div>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Diamante · Ondulado medio</p>
+                </div>
+              </div>
+              <span class="material-symbols-outlined text-light-on-surface-variant shrink-0" aria-hidden="true">chevron_right</span>
+            </a>
+
+            <!-- Client 2: Lucas Vega -->
+            <!-- COMPONENT: card-interactive -->
+            <a href="../diagnostico-cortes/DiagnosticoCortes.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-light-surface-container-lowest rounded-xl border border-light-outline-variant p-4 hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change flex items-center justify-between gap-3">
+              <div class="flex items-center gap-3 min-w-0">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAfgIlUjfzbBWV2SS-J6Fv6CzOqyjFaVdr4VEOS0P_P00GgyAphXdxtQn01PKkPq56XHdsv4l6bF6dAetx1OZj-owkqWePuCQniNY6w7aJPAj_lodPmA0a0sUgv_iZO3a-YNAYMuw17pvGJH90qT4kAjfO9kP5dJBYniBWDeGWpWoxndLDgEBsQuIBNKJmhdI3ocq9wG66bjDA-OjARRR0NCxxTrj7Vb7Q9hchICC8Q0WMKbO9byj_Qbx8" alt="Lucas Vega" class="w-12 h-12 rounded-md object-cover shrink-0" data-stitch-original-src="50e6737a6c2cfec3===../../images/corte_quiff_taper.jpg">
+                <div class="min-w-0">
+                  <div class="flex items-center gap-2">
+                    <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Lucas Vega</h3>
+                    <!-- COMPONENT: badge-success -->
+                    <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-success-container text-on-success-container">
+                      <span data-design-text-token="label-sm" class="font-label text-label-sm">Simulado</span>
+                    </span>
+                  </div>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Cuadrado · Liso grueso</p>
+                </div>
+              </div>
+              <span class="material-symbols-outlined text-light-on-surface-variant shrink-0" aria-hidden="true">chevron_right</span>
+            </a>
+
+            <!-- Client 3: Andrés Mora -->
+            <!-- COMPONENT: card-interactive -->
+            <a href="../escaneo-frontal/EscaneoFrontal.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-light-surface-container-lowest rounded-xl border border-light-outline-variant p-4 hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change flex items-center justify-between gap-3">
+              <div class="flex items-center gap-3 min-w-0">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBM6WcQSNGnUl57SCPO-6TMel267smtlgvITNkVOYnqk3W5xdriJK8YrU2MmgNTVMhmX4y_Avqdo03S4KKDGISeAmXccee_2CCWap3xdaElldr-0C04Zgz9PvzE8TCfCSrx0pE_wIxRePq-dYRSnALGd67KIvNAn4myCM-MZ5q4A_n-EYfDPQsJMPrBSTEN4o0-nJVMhqodRTlqahiLTbpqwrDb8KHJUuTk43ZWeZATMQijZVEohGjXCZG5" alt="Andrés Mora" class="w-12 h-12 rounded-md object-cover shrink-0" data-stitch-original-src="b6dd38b0165cdf9d===../../images/corte_french_crop.jpg">
+                <div class="min-w-0">
+                  <div class="flex items-center gap-2">
+                    <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Andrés Mora</h3>
+                    <!-- COMPONENT: badge-status -->
+                    <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center px-2 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container">
+                      <span data-design-text-token="label-sm" class="font-label text-label-sm">Pendiente</span>
+                    </span>
+                  </div>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Ovalado · Rizado fino</p>
+                </div>
+              </div>
+              <span class="material-symbols-outlined text-light-on-surface-variant shrink-0" aria-hidden="true">chevron_right</span>
+            </a>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <!-- Bottom App Navigation (Shared Shell) -->
+    <nav aria-label="Navegación principal" class="fixed bottom-0 inset-x-0 max-w-md mx-auto bg-light-surface-container-lowest border-t border-light-outline-variant px-page-margin py-2 z-20">
+      <div class="grid grid-cols-3 gap-2">
+        <a href="InicioBarbero.html" aria-current="page" class="flex flex-col items-center justify-center gap-1 py-1.5 rounded-md text-light-primary">
+          <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">home</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Inicio</span>
+        </a>
+        <a href="../escaneo-frontal/EscaneoFrontal.html" class="flex flex-col items-center justify-center gap-1 py-1.5 rounded-md text-light-on-surface-variant hover:text-light-on-surface">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">center_focus_strong</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Escáner</span>
+        </a>
+        <a href="../diagnostico-cortes/DiagnosticoCortes.html" class="flex flex-col items-center justify-center gap-1 py-1.5 rounded-md text-light-on-surface-variant hover:text-light-on-surface">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">style</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Cortes</span>
+        </a>
+      </div>
+    </nav>
+
+  </div>
+
+
+</body></html>
